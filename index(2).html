@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>Nexus Host | Hosting de bots</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --panel: #131d32;
+      --line: #263653;
+      --text: #f4f7ff;
+      --muted: #a8b5cc;
+      --blue: #4388ff;
+      --cyan: #56d6e8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 80% 5%, rgba(67,136,255,.18), transparent 38%),
+        radial-gradient(ellipse at 10% 45%, rgba(86,214,232,.09), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .wrap { width: min(1080px, 100% - 36px); margin: auto; }
+    header {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(168,181,204,.15);
+    }
+    .brand { font-weight: 800; letter-spacing: .7px; font-size: 1.2rem; }
+    .brand span { color: var(--blue); }
+    .status {
+      color: #a7f3d0; background: rgba(16,185,129,.12);
+      border: 1px solid rgba(16,185,129,.3);
+      border-radius: 999px; padding: 7px 11px; font-size: .78rem;
+    }
+    main { padding: 70px 0 48px; }
+    .hero { max-width: 720px; }
+    .eyebrow {
+      color: var(--cyan); text-transform: uppercase;
+      letter-spacing: 2px; font-size: .75rem; font-weight: 700;
+    }
+    h1 { font-size: clamp(2.5rem, 8vw, 4.8rem); line-height: 1.04; margin: 16px 0; }
+    h1 span { color: var(--blue); }
+    .intro { color: var(--muted); font-size: 1.08rem; line-height: 1.75; max-width: 610px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button {
+      display: inline-block; padding: 13px 19px; border-radius: 10px;
+      text-decoration: none; font-weight: 700; border: 1px solid var(--line);
+    }
+    .primary { background: var(--blue); color: white; border-color: var(--blue); }
+    .secondary { color: var(--text); background: rgba(255,255,255,.03); }
+    .notice {
+      margin-top: 26px; padding: 13px 15px; border-radius: 10px;
+      border: 1px solid rgba(86,214,232,.22);
+      background: rgba(86,214,232,.06); color: var(--muted); font-size: .88rem;
+    }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 55px; }
+    .card {
+      background: rgba(19,29,50,.86); border: 1px solid var(--line);
+      border-radius: 16px; padding: 22px;
+    }
+    .icon { font-size: 1.6rem; }
+    h2 { font-size: 1.05rem; margin: 13px 0 8px; }
+    .card p { color: var(--muted); line-height: 1.6; font-size: .92rem; margin: 0; }
+    footer { border-top: 1px solid rgba(168,181,204,.15); padding: 22px 0 30px; color: var(--muted); font-size: .82rem; }
+    @media (max-width: 650px) {
+      main { padding-top: 52px; }
+      .grid { grid-template-columns: 1fr; margin-top: 38px; }
+      header { min-height: 66px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand">NEXUS <span>HOST</span></div>
+    <div class="status">● Proyecto en desarrollo</div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Hosting privado para tus proyectos</div>
+      <h1>Tus bots, <span>en un solo lugar.</span></h1>
+      <p class="intro">
+        Nexus Host será un panel privado para que vos y tus amigos puedan
+        administrar sus bots de Python y Node.js desde una misma plataforma.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="#funciones">Conocer el proyecto</a>
+        <a class="button secondary" href="#estado">Ver estado</a>
+      </div>
+      <div class="notice" id="estado">
+        Esta es la primera versión visual. El registro de usuarios y la ejecución
+        de bots todavía no están conectados.
+      </div>
+    </section>
+
+    <section class="grid" id="funciones" aria-label="Funciones previstas">
+      <article class="card">
+        <div class="icon">🐍</div>
+        <h2>Bots de Python</h2>
+        <p>Preparamos soporte para proyectos escritos en Python.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🟨</div>
+        <h2>Bots de Node.js</h2>
+        <p>Preparamos soporte para proyectos escritos en JavaScript.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🛡️</div>
+        <h2>Acceso privado</h2>
+        <p>La idea es que solamente el administrador pueda crear las cuentas.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Nexus Host · Proyecto personal en desarrollo.</div>
+  </footer>
+</body>
+</html>
